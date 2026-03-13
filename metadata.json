@@ -1,0 +1,5 @@
+{
+  "name": "TradeShield AI - Fraud & Anomaly Detection",
+  "description": "An AI-powered platform for detecting trade-based money laundering, over-invoicing, and ghost shipments using machine learning.",
+  "requestFramePermissions": []
+}
